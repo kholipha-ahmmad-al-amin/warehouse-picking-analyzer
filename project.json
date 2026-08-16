@@ -1,0 +1,17 @@
+{
+  "number": 253,
+  "name": "warehouse-picking-analyzer",
+  "title": "Warehouse Picking Analyzer",
+  "niche": "warehouse pick path and batch planning",
+  "target_user": "warehouse operators",
+  "primary_skill": "Python operations analytics",
+  "secondary_skills": "Analyzer, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "compare records and explain the largest drivers for warehouse pick path and batch planning.",
+  "input_data": "tabular sample records",
+  "expected_output": "ranked analysis report",
+  "uniqueness": "Domain warehouse-picking addresses warehouse pick path and batch planning; workflow analyzer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 26,
+  "workflow_index": 3
+}
